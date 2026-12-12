@@ -1,0 +1,17 @@
+# Archivos generados por Gradle y Android Studio
+/.gradle/
+/build/
+/app/build/
+/.kotlin/
+/local.properties
+.DS_Store
+captures/
+
+# Bases de datos H2 que generan los microservicios al ejecutarse
+backend/**/data/
+*.mv.db
+*.trace.db
+
+# La llave de firma (keystore/) y keystore.properties SI van en el repositorio
+# porque la evaluacion pide entregar el APK firmado con su configuracion.
+# El APK firmado se entrega en entregables/.

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MPAZ NEB</string>
+    <string name="canal_notificaciones_id">mpaz_sesiones</string>
+    <string name="canal_notificaciones_nombre">Sesiones de trabajo</string>
+</resources>

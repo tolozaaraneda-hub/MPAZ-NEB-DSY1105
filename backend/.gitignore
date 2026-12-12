@@ -1,0 +1,11 @@
+# Archivos generados por Gradle
+.gradle/
+build/
+*/build/
+
+# Base de datos H2 generada al ejecutar los microservicios
+data/
+*/data/
+*.db
+*.mv.db
+*.trace.db

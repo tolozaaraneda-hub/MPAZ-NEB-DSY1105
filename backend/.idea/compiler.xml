@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="17" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="backend.ms-actividades" options="-parameters" />
+      <module name="backend.ms-actividades.main" options="-parameters" />
+      <module name="backend.ms-actividades.test" options="-parameters" />
+      <module name="backend.ms-resultados" options="-parameters" />
+      <module name="backend.ms-resultados.main" options="-parameters" />
+      <module name="backend.ms-resultados.test" options="-parameters" />
+    </option>
+  </component>
+</project>
