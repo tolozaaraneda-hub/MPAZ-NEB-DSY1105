@@ -55,11 +55,7 @@ import com.example.proyectosemestral20.ui.componentes.CargandoCentrado
 import com.example.proyectosemestral20.ui.componentes.MensajeRetroalimentacion
 import com.example.proyectosemestral20.viewmodel.EstudianteViewModel
 
-/**
- * Modulo de Lectura.
- * Muestra el texto de la actividad, permite escucharlo con la voz del
- * dispositivo y responder las preguntas de comprension con alternativas.
- */
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PantallaLectura(
@@ -324,8 +320,9 @@ fun PantallaLectura(
                                     fontSize = 12.sp
                                 )
                                 Text(
-                                    text = "Por mejorar: ${estado.resumen?.errores ?: 0}",
-                                    fontSize = 12.sp
+                                    text = "Respuestas por mejorar: ${estado.resumen?.errores ?: 0}",
+                                    fontSize = 14.sp,
+                                    color = MaterialTheme.colorScheme.error
                                 )
                             }
                         }

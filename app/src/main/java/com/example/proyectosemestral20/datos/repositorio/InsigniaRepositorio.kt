@@ -17,11 +17,7 @@ class InsigniaRepositorio(
     private val dao: DaoLocal
 ) {
 
-    /**
-     * Pide una insignia a la API externa y la guarda como ganada.
-     * El numero se calcula a partir de los aciertos del estudiante, asi cada
-     * avance entrega una insignia distinta.
-     */
+
     suspend fun ganarInsignia(numero: Int): Result<Insignia> = withContext(Dispatchers.IO) {
         runCatching {
             val numeroValido = ajustarNumero(numero)

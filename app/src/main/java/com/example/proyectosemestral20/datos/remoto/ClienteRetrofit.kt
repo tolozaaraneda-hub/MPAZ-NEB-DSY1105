@@ -17,8 +17,8 @@ import java.util.concurrent.TimeUnit
  */
 object ClienteRetrofit {
 
-    const val URL_ACTIVIDADES = "http://10.0.2.2:8081/"
-    const val URL_RESULTADOS = "http://10.0.2.2:8082/"
+    const val URL_ACTIVIDADES = "http://172.20.10.14:8081/"
+    const val URL_RESULTADOS = "http://172.20.10.14:8082/"
     const val URL_POKEAPI = "https://pokeapi.co/"
 
     private val registro = HttpLoggingInterceptor().apply {
